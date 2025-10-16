@@ -445,6 +445,13 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 -   [SimpleSoftwareIO](https://github.com/SimpleSoftwareIO) - QR Code package
 -   [DomPDF](https://github.com/barryvdh/laravel-dompdf) - PDF generation
 
+## Bazı Örnek sayfalar
+
+![Ana sayfa](docs/image4.png)
+![Admin Panel](docs/image5.png)
+![Kasa Paneli](docs/image6.png)
+![Garson Paneli](docs/image7.png)
+
 ---
 
 <div align="center">
