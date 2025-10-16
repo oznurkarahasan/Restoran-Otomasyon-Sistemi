@@ -7,8 +7,6 @@
   <img src="https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=for-the-badge" alt="Status">
 </div>
 
-
-
 ## 📋 Proje Hakkında
 
 **ZeroServes**, modern restoran işletmeleri için geliştirilmiş kapsamlı bir yönetim sistemidir. QR kod tabanlı sipariş sistemi, çoklu kullanıcı rolleri, gerçek zamanlı stok takibi ve gelişmiş oturum yönetimi ile restoran operasyonlarını dijitalleştirir.
@@ -437,11 +435,8 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 
 ## 👨‍💻 Geliştirici
 
-**ZeroServes Development Team**
-
--   📧 Email: info@zeroserves.com
--   🌐 Website: https://zeroserves.com
--   📱 GitHub: [@zeroserves](https://github.com/zeroserves)
+-   📧 Email: oznurkarahasann@gmail.com
+-   📱 GitHub: [@oznurkarahasan](https://github.com/oznurkarahasan)
 
 ## 🙏 Teşekkürler
 
@@ -453,6 +448,6 @@ Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 ---
 
 <div align="center">
-  <p>Made with ❤️ by ZeroServes Team</p>
+  <p>Made with ❤️ by me</p>
   <p>⭐ Star this repo if you found it helpful!</p>
 </div>
